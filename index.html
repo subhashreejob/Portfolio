@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subhashree Karmakar | M.Sc. Chemistry (Organic) Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Portfolio of Subhashree Karmakar, M.Sc. Chemistry (Organic), with interests in analytical chemistry, green synthesis, quality control and laboratory testing.">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #020617;
+      --bg-section: #020617;
+      --accent: #22c55e;
+      --accent-soft: rgba(34,197,94,0.08);
+      --text-main: #e5e7eb;
+      --text-muted: #9ca3af;
+      --border-soft: rgba(148,163,184,0.35);
+      --link: #38bdf8;
+      --link-hover: #7dd3fc;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top, #0f172a 0, #020617 45%, #000000 100%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--link-hover);
+      text-decoration: underline;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom,
+        rgba(15,23,42,0.98),
+        rgba(15,23,42,0.86),
+        transparent
+      );
+      border-bottom: 1px solid rgba(15,23,42,0.95);
+    }
+
+    .nav-container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+
+    .brand-name {
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.92rem;
+      color: #f9fafb;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    nav ul {
+      display: flex;
+      gap: 1.4rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.88rem;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      padding-bottom: 0.1rem;
+      border-bottom: 1px solid transparent;
+    }
+
+    nav a:hover {
+      color: #f9fafb;
+      border-bottom-color: var(--accent);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border-radius: 0.375rem;
+      border: 1px solid var(--border-soft);
+      color: var(--text-main);
+      padding: 0.25rem 0.6rem;
+      font-size: 0.8rem;
+    }
+
+    /* Layout */
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem 1.25rem;
+    }
+
+    section {
+      padding: 3rem 0 2rem 0;
+      border-bottom: 1px solid rgba(15,23,42,0.85);
+    }
+
+    .section-header {
+      margin-bottom: 1.5rem;
+    }
+
+    .section-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+    }
+
+    .section-title {
+      font-family: "Merriweather", serif;
+      font-weight: 600;
+      font-size: 1.6rem;
+      margin: 0;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      max-width: 40rem;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+      gap: 2.5rem;
+      align-items: center;
+      padding-top: 2.4rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 0.18rem 0.7rem;
+      font-size: 0.78rem;
+      color: var(--accent);
+      border: 1px solid rgba(34,197,94,0.4);
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: "Merriweather", serif;
+      font-size: 2.2rem;
+      margin: 0 0 0.25rem 0;
+    }
+
+    .hero-title span {
+      color: var(--accent);
+    }
+
+    .hero-tagline {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .hero-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.55rem 1.2rem;
+      font-size: 0.9rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #022c22;
+      border-color: var(--accent);
+      font-weight: 500;
+    }
+
+    .btn-primary:hover {
+      background: #4ade80;
+      border-color: #4ade80;
+      text-decoration: none;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-main);
+      border-color: var(--border-soft);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .hero-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta strong {
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    /* Hero panel */
+    .hero-panel {
+      border-radius: 1rem;
+      border: 1px solid var(--border-soft);
+      padding: 1.2rem 1.1rem;
+      background: radial-gradient(circle at top left,
+        rgba(148,163,184,0.1),
+        rgba(15,23,42,0.98)
+      );
+    }
+
+    .hero-panel-title {
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-panel-item {
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-panel-item-title {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      margin-bottom: 0.1rem;
+    }
+
+    .hero-panel-item-text {
+      font-size: 0.9rem;
+    }
+
+    /* Grids / cards */
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.15fr);
+      gap: 2rem;
+    }
+
+    .card {
+      border-radius: 0.9rem;
+      border: 1px solid var(--border-soft);
+      padding: 1.1rem 1.1rem 1rem 1.1rem;
+      background: rgba(15,23,42,0.92);
+    }
+
+    .card-header {
+      font-weight: 500;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .card-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .card-list {
+      padding-left: 1.1rem;
+      margin: 0.2rem 0 0.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    .card-list li {
+      margin-bottom: 0.3rem;
+    }
+
+    /* Timeline */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 1px solid var(--border-soft);
+    }
+
+    .timeline-item {
+      padding-left: 1rem;
+      margin-bottom: 1.2rem;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 0.25rem;
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .timeline-title {
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .timeline-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .timeline-detail {
+      font-size: 0.88rem;
+      margin-top: 0.25rem;
+    }
+
+    /* Tags */
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.35rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      border-radius: 999px;
+      padding: 0.15rem 0.6rem;
+      border: 1px solid rgba(148,163,184,0.5);
+      color: var(--text-muted);
+      background: rgba(15,23,42,0.9);
+    }
+
+    /* Table */
+    .table-wrapper {
+      border-radius: 0.9rem;
+      border: 1px solid var(--border-soft);
+      overflow: hidden;
+      background: rgba(15,23,42,0.95);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    thead {
+      background: rgba(15,23,42,1);
+    }
+
+    th, td {
+      padding: 0.55rem 0.7rem;
+      border-bottom: 1px solid rgba(30,41,59,0.9);
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      font-weight: 500;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Contact grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.1fr);
+      gap: 2rem;
+    }
+
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .contact-list li {
+      margin-bottom: 0.45rem;
+    }
+
+    footer {
+      border-top: 1px solid rgba(15,23,42,0.95);
+      padding: 1.1rem 1.25rem 1.4rem 1.25rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      background: #020617;
+    }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        padding-top: 0.7rem;
+        padding-bottom: 0.5rem;
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-panel {
+        margin-top: 1.5rem;
+      }
+
+      .two-col {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 540px) {
+      .hero-title {
+        font-size: 1.85rem;
+      }
+
+      .section-title {
+        font-size: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="brand">
+      <span class="brand-name">Subhashree Karmakar</span>
+      <span class="brand-sub">M.Sc. Chemistry (Organic) · Midnapore College (Autonomous)</span>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation">Menu</button>
+    <nav aria-label="Primary">
+      <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#career">Career Interests</a></li>
+        <li><a href="#contact">CV & Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero">
+      <div>
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span>M.Sc. Chemistry (Organic) · 2025 Graduate</span>
+        </div>
+
+        <h1 class="hero-title">
+          Subhashree Karmakar<br>
+          <span>M.Sc. Chemistry (Organic) Graduate</span>
+        </h1>
+
+        <p class="hero-tagline">
+          Where curiosity meets chemical precision.
+        </p>
+
+        <p class="hero-text">
+          I am an M.Sc. Chemistry graduate with specialization in Organic Chemistry from Midnapore College
+          (Autonomous), under Vidyasagar University. My academic work has focused on experimental synthesis,
+          chemical analysis and laboratory techniques related to organic and inorganic systems. I am particularly
+          interested in analytical chemistry, quality control and laboratory testing in the chemical and
+          pharmaceutical industries.
+        </p>
+
+        <p class="hero-text">
+          Through my M.Sc. project on the green synthesis of silver nanoparticles, I gained experience in designing
+          experiments, handling instruments such as UV–Vis spectrophotometers and X-ray diffraction systems, and
+          interpreting experimental results. I am now seeking entry-level roles where I can apply my laboratory skills
+          in real industrial environments.
+        </p>
+
+        <div class="hero-actions">
+          <!-- Replace # with actual CV link when ready -->
+          <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+            Download CV (PDF)
+          </a>
+          <a class="btn btn-ghost" href="#contact">
+            View Contact Details
+          </a>
+        </div>
+
+        <p class="hero-meta">
+          <strong>Current status:</strong> M.Sc. Chemistry (Organic) completed in June 2025<br>
+          <strong>Open to:</strong> QC / QA roles, analytical chemist positions, laboratory analyst roles,
+          and formulation-related positions in chemical or pharmaceutical industries.
+        </p>
+      </div>
+
+      <aside class="hero-panel" aria-label="Snapshot">
+        <div class="hero-panel-title">At a Glance</div>
+
+        <div class="hero-panel-item">
+          <div class="hero-panel-item-title">Specialization</div>
+          <div class="hero-panel-item-text">
+            M.Sc. Chemistry (Organic) · Green synthesis · Analytical methods
+          </div>
+        </div>
+
+        <div class="hero-panel-item">
+          <div class="hero-panel-item-title">Key Techniques</div>
+          <div class="hero-panel-item-text">
+            UV–Vis spectrophotometry, TLC, basic XRD exposure, solution preparation, titration.
+          </div>
+        </div>
+
+        <div class="hero-panel-item">
+          <div class="hero-panel-item-title">Location</div>
+          <div class="hero-panel-item-text">
+            West Midnapore, West Bengal, India
+          </div>
+        </div>
+
+        <div class="hero-panel-item">
+          <div class="hero-panel-item-title">Email</div>
+          <div class="hero-panel-item-text">
+            <a href="mailto:karmakarsubhashree09@gmail.com">karmakarsubhashree09@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="hero-panel-item">
+          <div class="hero-panel-item-title">Links</div>
+          <div class="hero-panel-item-text">
+            <!-- Replace # with real LinkedIn if she creates one -->
+            LinkedIn (to be added)
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-header">
+      <div class="section-kicker">Profile</div>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">
+        A short overview for recruiters, hiring managers and laboratory supervisors.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p>
+          I completed my Master of Science in Chemistry with specialization in Organic Chemistry from
+          Midnapore College (Autonomous), under Vidyasagar University, in 2025 with a CGPA of 7.83.
+          My academic background combines classroom learning with hands-on laboratory experience across
+          organic, inorganic, physical and analytical chemistry.
+        </p>
+        <p>
+          My M.Sc. project on the green synthesis of silver nanoparticles using <em>Hygrophila auriculata</em>
+          introduced me to eco-friendly synthetic approaches, basic nanomaterials characterization and data
+          interpretation. Along with this, my B.Sc. in Chemistry (CGPA 8.90) built a strong foundation in core
+          chemistry concepts and laboratory practices.
+        </p>
+        <p>
+          I am now looking for opportunities where I can apply my training in analytical methods, experimental
+          procedures and careful documentation to support quality control, quality assurance, and laboratory
+          operations in chemical, pharmaceutical, or related industries.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Quick Facts</div>
+        <ul class="contact-list">
+          <li><strong>Name:</strong> Subhashree Karmakar</li>
+          <li><strong>Highest Degree:</strong> M.Sc. in Chemistry (Organic)</li>
+          <li><strong>Graduation Year:</strong> 2025</li>
+          <li><strong>College:</strong> Midnapore College (Autonomous), under Vidyasagar University</li>
+          <li><strong>Based in:</strong> West Midnapore, West Bengal, India</li>
+          <li><strong>Languages:</strong> English, Bengali (fluent); Hindi (conversational)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-header">
+      <div class="section-kicker">Background</div>
+      <h2 class="section-title">Education</h2>
+      <p class="section-subtitle">
+        Formal academic training and specialization in Chemistry.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <ul class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-title">
+              M.Sc. in Chemistry (Organic)
+            </div>
+            <div class="timeline-meta">
+              Midnapore College (Autonomous), under Vidyasagar University · West Midnapore · 2023–2025
+            </div>
+            <div class="timeline-detail">
+              CGPA: 7.83<br>
+              Specialization in Organic Chemistry with coursework across advanced organic reactions,
+              spectroscopy and instrumental methods of analysis.<br><br>
+              <strong>M.Sc. Project:</strong> “Green synthesis of silver nanoparticles using
+              <em>Hygrophila auriculata</em>”
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-title">
+              B.Sc. in Chemistry
+            </div>
+            <div class="timeline-meta">
+              R.N.L. Khan Women's College (Autonomous), Vidyasagar University · 2020–2023
+            </div>
+            <div class="timeline-detail">
+              CGPA: 8.90<br>
+              Built a strong foundation in inorganic, organic and physical chemistry, along with core laboratory
+              techniques and quantitative analysis.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Selected Coursework</div>
+        <div class="card-meta">
+          Key modules relevant to analytical and industrial chemistry.
+        </div>
+        <ul class="card-list">
+          <li>Advanced Organic Chemistry</li>
+          <li>Spectroscopy and Structural Elucidation</li>
+          <li>Instrumental Methods of Analysis</li>
+          <li>Analytical Chemistry Laboratory</li>
+          <li>Physical Chemistry and Thermodynamics</li>
+          <li>Inorganic Chemistry and Coordination Compounds</li>
+          <li>Environmental and Green Chemistry (exposure)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-header">
+      <div class="section-kicker">Capabilities</div>
+      <h2 class="section-title">Skills & Techniques</h2>
+      <p class="section-subtitle">
+        Laboratory, analytical and professional skills relevant for entry-level roles in QC, QA and chemical analysis.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-header">Laboratory & Analytical Skills</div>
+        <ul class="card-list">
+          <li>UV–Vis spectrophotometry (basic operation and data interpretation)</li>
+          <li>Thin Layer Chromatography (TLC) for monitoring reactions</li>
+          <li>Exposure to X-ray diffraction (XRD) data and sample preparation</li>
+          <li>Solution preparation, standardization and volumetric analysis</li>
+          <li>Acid-base and redox titrations</li>
+          <li>Recrystallization and basic purification methods</li>
+          <li>Sample handling, labeling and basic documentation</li>
+          <li>Awareness of laboratory safety and handling of common reagents and solvents</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Software & Professional Skills</div>
+        <ul class="card-list">
+          <li>MS Word, PowerPoint, Excel for reports, presentations and simple data handling</li>
+          <li>Basic tabulation and chart preparation for experimental data</li>
+          <li>Clear written communication of procedures and observations</li>
+          <li>Ability to follow standard operating procedures (SOPs) and practical manuals</li>
+          <li>Teamwork and coordination in shared laboratory environments</li>
+        </ul>
+        <div class="card-header" style="margin-top:0.6rem;">Languages</div>
+        <ul class="card-list">
+          <li>English – Fluent</li>
+          <li>Bengali – Fluent</li>
+          <li>Hindi – Conversational</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header">
+      <div class="section-kicker">Work</div>
+      <h2 class="section-title">Academic Project & Interests</h2>
+      <p class="section-subtitle">
+        The main M.Sc. project and thematic interests that guide future work.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-header">M.Sc. Project</div>
+        <div class="card-meta">
+          2024–2025 · Midnapore College (Autonomous)
+        </div>
+        <p style="font-size:0.9rem; margin-top:0.2rem;">
+          <strong>Title:</strong> Green synthesis of silver nanoparticles using
+          <em>Hygrophila auriculata</em>
+        </p>
+        <ul class="card-list">
+          <li>Carried out plant-mediated synthesis of silver nanoparticles using an eco-friendly method.</li>
+          <li>Observed characteristic colour changes and UV–Vis spectra as indicators of nanoparticle formation.</li>
+          <li>Prepared samples and gained exposure to XRD-based structural analysis.</li>
+          <li>Recorded experimental conditions, basic optimization attempts and stability observations.</li>
+          <li>Reviewed literature on possible antibacterial and materials applications of green-synthesized nanoparticles.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Green chemistry</span>
+          <span class="tag">Nanoparticles</span>
+          <span class="tag">UV–Vis</span>
+          <span class="tag">XRD (exposure)</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="card">
+          <div class="card-header">Research & Professional Interests</div>
+          <ul class="card-list">
+            <li><strong>Green Chemistry:</strong> Interest in environmentally friendly synthetic routes and
+                minimizing hazardous chemical usage.</li>
+            <li><strong>Analytical Chemistry:</strong> Focus on measurement, testing and data interpretation for
+                quality control and research.</li>
+            <li><strong>Nanomaterials (basic exposure):</strong> Initial experience with nanoparticle synthesis and
+                characterization.</li>
+            <li><strong>Industrial Quality Control:</strong> Keen to apply academic laboratory skills to routine
+                testing and compliance in chemical and pharmaceutical industries.</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:1rem;">
+          <div class="card-header">Other Academic Work (to be updated)</div>
+          <div class="card-meta">
+            This section can later include seminar presentations, mini-projects or notable practicals from B.Sc. and M.Sc.
+          </div>
+          <p style="font-size:0.88rem;">
+            Examples to add later:
+          </p>
+          <ul class="card-list">
+            <li>A seminar on a topic in organic or analytical chemistry.</li>
+            <li>Any high-scoring laboratory practicals or special experiments.</li>
+            <li>Participation in workshops, webinars or training programs related to chemistry.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER INTERESTS -->
+  <section id="career">
+    <div class="section-header">
+      <div class="section-kicker">Next Steps</div>
+      <h2 class="section-title">Career Interests</h2>
+      <p class="section-subtitle">
+        Types of roles and environments where Subhashree is interested in working.
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-header">Target Roles</div>
+        <ul class="card-list">
+          <li>Quality Control (QC) Chemist</li>
+          <li>Quality Assurance (QA) support roles</li>
+          <li>Laboratory Analyst / Laboratory Technician</li>
+          <li>Analytical Chemistry Assistant</li>
+          <li>Production support roles with strong lab component in chemical or pharma plants</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Preferred Sectors</div>
+        <ul class="card-list">
+          <li>Pharmaceutical companies</li>
+          <li>Chemical manufacturing units</li>
+          <li>Testing and analytical laboratories</li>
+          <li>Research and development labs (entry-level support)</li>
+          <li>Environmental or materials testing labs (where chemistry is core)</li>
+        </ul>
+        <p style="font-size:0.88rem; margin-top:0.6rem; color:var(--text-muted);">
+          Open to roles in West Bengal and other locations in India, depending on opportunity and growth
+          prospects.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header">
+      <div class="section-kicker">Contact</div>
+      <h2 class="section-title">CV & Contact</h2>
+      <p class="section-subtitle">
+        For recruiters and hiring teams who would like to request a CV, schedule an interview, or discuss opportunities.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <div class="card">
+          <div class="card-header">Download CV</div>
+          <p style="font-size:0.9rem; margin-top:0.2rem;">
+            A complete CV including academic details, project information and skills can be provided on request.
+          </p>
+          <!-- When you have a CV link, update the href below -->
+          <p>
+            <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+              Open CV (PDF)
+            </a>
+          </p>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.4rem;">
+            This button can be updated later with a Google Drive link or any online CV file.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <div class="card">
+          <div class="card-header">Contact Information</div>
+          <ul class="contact-list">
+            <li><strong>Email:</strong>
+              <a href="mailto:karmakarsubhashree09@gmail.com">karmakarsubhashree09@gmail.com</a>
+            </li>
+            <li><strong>Location:</strong> West Midnapore, West Bengal, India</li>
+            <li><strong>LinkedIn:</strong> To be added (recommended for job applications)</li>
+          </ul>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.7rem;">
+            Subhashree is open to interviews, entry-level laboratory roles and trainee positions where she can
+            learn, contribute and grow in the field of chemistry.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; <span id="year"></span> Subhashree Karmakar. All rights reserved.
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+
+  // Current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+                </html>
